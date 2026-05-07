@@ -7,7 +7,7 @@
 body {
     /* font-family: Arial, Helvetica, sans-serif; */
     font-family: "Open Sans";
-    background-color: #fff;
+    background-color: #ebf0f3;
 }
 
 main{
@@ -24,12 +24,7 @@ header {
     justify-content: center; /* centraliza o conteúdo geral */
     align-items: center;
   }
-
-  img{
-    opacity: 1.0;
-  }
-#img {
-        
+#img { 
         display: block;
         margin-right: auto;
         width: 250px;
@@ -64,7 +59,7 @@ header {
     }
 
     nav li:hover {
-        border-bottom: 2px solid #058340;
+        border-bottom: 2px solid #fff;
         background-color: #058340;
     }
 
@@ -190,6 +185,7 @@ article{
 }
 
 #inscricao{
+    display: flex;
     margin: 0 auto;
     margin-top: 20px;
     width: 60%;
@@ -199,16 +195,37 @@ article{
     background-color: white;
     border-radius: 5px;
     box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+#top_inscr{
+    text-align: center;
+    width: 100%;
 }
 
 #inscricao h2{
     margin-bottom: 10px;
 }
 
+form{
+ width: 50vw;
+ display: flex;
+justify-content: flex-start;
+}
+input{
+    width: 100%;
+    height: 25px;
+}
+form button{
+    width: 50px;
+    margin-left: 5px;
+}
 #inscricao p{
     margin: 10px;
     margin: left 0;
-}
+} 
 
 footer{
     background-color: #007236;
@@ -217,3 +234,14 @@ footer{
     text-align: center;
 }
 
+#btn{
+    width: 100%;
+    height: 10px;
+}
+
+button#inp.btn{
+    border: 1px solid black;
+    background-color: rgb(250, 47, 47);
+    border-radius: 10%;
+    color: white;
+}
