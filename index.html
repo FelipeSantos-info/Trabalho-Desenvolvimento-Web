@@ -17,7 +17,7 @@
 <body>
     <header>
         <div id="img">
-            <img src="img/if.png" alt="logo do IFSP" width="250px">
+            <a href=""><img src="img/if.png" alt="logo do IFSP" width="250px"></a>
         </div>
         <div class="head">
             <h1>INFOIND</h1>
@@ -37,6 +37,7 @@
     </header>
 
     <main>
+
         <section id="info">
             <h1>Semana Acadêmico IFSP-Birigui de 2026</h1>
             <p>26 - 28 de Maio de 2026 - Auditório Principal</p>
@@ -65,19 +66,19 @@
             <div class="grid">
                 <article>
                     <div id="img1" class="foto"></div>
-                    <img src="https://picsum.photos/200" alt="lorem picsum" width="100px">
+                    <img src="img/Caça_Rato.png" alt="lorem picsum" width="100px">
                     <h3>Dr. João Silva</h3>
                     <p>Especialista em IA. Professor no IFSP.</p>
                 </article>
                 <article>
                     <div id="img2" class="foto"></div>
-                    <img src="https://picsum.photos/200" alt="lorem picsum" width="100px">
+                    <img src="img/Tabata.png" alt="lorem picsum" width="100px">
                     <h3>Profa. Maria Santos</h3>
                     <p>Engenheira Ambiental. Foco em sustentabilidade.</p>
                 </article>
                 <article>
                     <div id="img3" class="foto"></div>
-                    <img src="https://picsum.photos/200" alt="lorem picsum" width="100px">
+                    <img src="img/Pai_do_Cris.jpg" alt="lorem picsum" width="100px">
                     <h3>Eng. Pedro Oliveira</h3>
                     <p>Desenvolvedor Full-Stack. Inovação tech.</p>
                 </article>
@@ -85,14 +86,20 @@
         </section>
 
         <section id="inscricao">
-            <h2>Inscrições</h2>
-            <p>Inscrições gratuitas até 20/10/2024. Preencha o formulário abaixo:</p>
+            <div id="top_inscr">
+                <h2>Inscrições</h2>
+                <p>Inscrições gratuitas até 20/10/2024. Preencha o formulário abaixo:</p>
+            </div>
             <!-- Placeholder for form -->
-            <form style="max-width: 400px;">
-                <input type="text" placeholder="Nome" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;">
-                <input type="email" placeholder="Email" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;">
-                <button type="submit" class="btn" style="width:100%;">Enviar</button>
-            </form>
+            <div id="bottom_inscr">
+                <form style="max-width: 400px;">
+                    <div class="input">
+                        <input type="text" placeholder="Nome">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <button id="inp" type="submit" class="btn">Enviar</button>
+                </form>
+            </div>
         </section>
     </main>
 
